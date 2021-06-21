@@ -1,0 +1,11 @@
+.DS_Store
+*.o
+*.txt
+02-signals-guessing-game/parent
+02-signals-guessing-game/child1
+02-signals-guessing-game/child2
+03-semaphore-process-choreography/parent
+03-semaphore-process-choreography/child
+04-pthreads-ball-game/parent
+01-distributed-shared-memory/server
+01-distributed-shared-memory/client
